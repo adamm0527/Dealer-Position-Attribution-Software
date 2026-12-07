@@ -1,0 +1,49 @@
+keyid,asset_class,sub_class,bucket,bucket_harmonised,mat_lo_y,mat_hi_y,in_scope,role,total_keyid,notes
+PDPOSGS-B,UST,Bills,Bills,Bills,0,1,True,leaf,PDPOSGST-TOT,Treasury bills
+PDPOSGS-BFRN,UST,FRN,FRN,FRN,0,2,True,leaf,PDPOSGST-TOT,Floating rate notes; separate code from Jan 2015 (FRNs first issued Jan 2014)
+PDPOSGSC-L2,UST,Coupons,0-2y,0-2y,0,2,True,leaf,PDPOSGST-TOT,
+PDPOSGSC-G2L3,UST,Coupons,2-3y,2-3y,2,3,True,leaf,PDPOSGST-TOT,
+PDPOSGSC-G3L6,UST,Coupons,3-6y,3-6y,3,6,True,leaf,PDPOSGST-TOT,
+PDPOSGSC-G6L7,UST,Coupons,6-7y,6-7y,6,7,True,leaf,PDPOSGST-TOT,
+PDPOSGSC-G7L11,UST,Coupons,7-11y,7-11y,7,11,True,leaf,PDPOSGST-TOT,
+PDPOSGSC-G11,UST,Coupons,11y+,11y+,11,30,True,leaf,PDPOSGST-TOT,Retired Dec 2021; split into 11-21y and 21y+ from Jan 2022
+PDPOSGSC-G11L21,UST,Coupons,11-21y,11y+,11,21,True,leaf,PDPOSGST-TOT,From Jan 2022
+PDPOSGSC-G21,UST,Coupons,21y+,11y+,21,30,True,leaf,PDPOSGST-TOT,From Jan 2022
+PDPOSTIPS-L2,UST,TIPS,0-2y,0-2y,0,2,True,leaf,PDPOSGST-TOT,
+PDPOSTIPS-G2,UST,TIPS,2-6y,2-6y,2,6,True,leaf,PDPOSGST-TOT,
+PDPOSTIPS-G6L11,UST,TIPS,6-11y,6-11y,6,11,True,leaf,PDPOSGST-TOT,
+PDPOSTIPS-G11,UST,TIPS,11y+,11y+,11,30,True,leaf,PDPOSGST-TOT,
+PDPOSGST-TOT,UST,,,,,,True,total,,Reported total; despite its label it equals bills + FRN + coupons + TIPS
+PDPOSCSBND-L13,Corporate,IG,0-13m,0-13m,0,1.0833,True,leaf,PDPOSCS-TOT,
+PDPOSCSBND-G13,Corporate,IG,13m-5y,13m-5y,1.0833,5,True,leaf,PDPOSCS-TOT,Apr 2013 - Dec 2014 this code covered all IG > 13 months
+PDPOSCSBND-G5L10,Corporate,IG,5-10y,5-10y,5,10,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSBND-G10,Corporate,IG,10y+,10y+,10,30,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSBND-BEL,Corporate,HY,All,All,0,30,True,leaf,PDPOSCS-TOT,Retired Dec 2014; below investment grade - all maturities
+PDPOSCSBND-BELL13,Corporate,HY,0-13m,0-13m,0,1.0833,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSBND-BELG13,Corporate,HY,13m-5y,13m-5y,1.0833,5,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSBND-BELG5L10,Corporate,HY,5-10y,5-10y,5,10,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSBND-BELG10,Corporate,HY,10y+,10y+,10,30,True,leaf,PDPOSCS-TOT,From Jan 2015
+PDPOSCSCP,Corporate,CP,CP,CP,0,0.75,False,leaf,PDPOSCS-TOT,Commercial paper; excluded (negligible rate risk; no data)
+PDPOSCS-TOT,Corporate,,,,,,True,total,,Reported total
+PDPOSFGS-DN,Agency,Discount notes,Discount notes,Discount notes,0,1,True,leaf,PDPOSFGS-TOT,
+PDPOSFGS-C,Agency,Coupons,Coupons,Coupons,1,10,True,leaf,PDPOSFGS-TOT,Maturity split not reported; 1-10y is an assumption
+PDPOSFGS-TOT,Agency,,,,,,True,total,,Reported total
+PDPOSMBSFGS-PT,Agency MBS,Pass-throughs,Pass-throughs,Pass-throughs,,,True,leaf,PDPOSMBS-TOT,Retired Dec 2021; split into TBAs and specified pools from Jan 2022
+PDPOSMBSFGS-TBA,Agency MBS,Pass-throughs,TBA,Pass-throughs,,,True,leaf,PDPOSMBS-TOT,From Jan 2022
+PDPOSMBSFGS-ST,Agency MBS,Pass-throughs,Specified pools,Pass-throughs,,,True,leaf,PDPOSMBS-TOT,From Jan 2022
+PDPOSMBSFGS-C,Agency MBS,CMOs,CMOs,CMOs,,,True,leaf,PDPOSMBS-TOT,
+PDPOSMBSFGS-OR,Agency MBS,Other,Other,Other,,,True,leaf,PDPOSMBS-TOT,All other agency residential MBS
+PDPOSMBSNA-R,Non-agency MBS,Residential,Residential,Residential,,,False,leaf,PDPOSMBS-TOT,Excluded: no usable market data
+PDPOSMBSNA-O,Non-agency MBS,CMBS and other,CMBS and other,CMBS and other,,,False,leaf,PDPOSMBS-TOT,Excluded: no usable market data
+PDPOSMBS-TOT,Agency MBS,,,,,,True,total,,Reported total; equals agency + non-agency MBS
+PDPOSSMGO-L13,Muni,Fixed,0-13m,0-13m,0,1.0833,False,leaf,PDPOSSMGO-TOT,Excluded: no free muni curve
+PDPOSSMGO-G13,Muni,Fixed,13m-5y,13m-5y,1.0833,5,False,leaf,PDPOSSMGO-TOT,Apr 2013 - Dec 2014 covered all > 13 months
+PDPOSSMGO-G5L10,Muni,Fixed,5-10y,5-10y,5,10,False,leaf,PDPOSSMGO-TOT,
+PDPOSSMGO-G10,Muni,Fixed,10y+,10y+,10,30,False,leaf,PDPOSSMGO-TOT,
+PDPOSSMGO-VRD,Muni,VRDN,VRDN,VRDN,0,0.1,False,leaf,PDPOSSMGO-TOT,Variable rate demand notes
+PDPOSSMGO-TOT,Muni,,,,,,False,total,,Reported total
+PDPOSABS-ALB,ABS,Auto,Auto,Auto,,,False,leaf,PDPOSABS-TOT,Excluded: no usable market data
+PDPOSABS-CCB,ABS,Credit card,Credit card,Credit card,,,False,leaf,PDPOSABS-TOT,Excluded
+PDPOSABS-SLB,ABS,Student loan,Student loan,Student loan,,,False,leaf,PDPOSABS-TOT,Excluded
+PDPOSABS-OAB,ABS,Other,Other,Other,,,False,leaf,PDPOSABS-TOT,Excluded
+PDPOSABS-TOT,ABS,,,,,,False,total,,Reported total
